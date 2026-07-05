@@ -1,0 +1,335 @@
+/* ============================================================
+   DriveForHire — Auth Pages CSS
+   ============================================================ */
+
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2241 0%, #1a365d 50%, #1e4080 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-page::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 30% 70%, rgba(212,175,55,0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 70% 30%, rgba(30,64,128,0.5) 0%, transparent 50%),
+        repeating-linear-gradient(45deg, transparent, transparent 60px, rgba(255,255,255,0.01) 60px, rgba(255,255,255,0.01) 120px);
+}
+
+.auth-card {
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.35);
+    max-width: 480px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.auth-header {
+    background: linear-gradient(135deg, #0f2241, #1a365d);
+    padding: 32px 36px;
+    text-align: center;
+}
+
+.auth-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.auth-logo-icon {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, #d4af37, #f0d060);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: #0f2241; font-size: 20px;
+}
+
+.auth-logo-text {
+    font-size: 22px; font-weight: 800; color: white;
+}
+
+.auth-logo-text .accent { color: #d4af37; }
+
+.auth-subtitle {
+    color: rgba(255,255,255,0.65);
+    font-size: 13px;
+    margin: 0;
+}
+
+.auth-body { padding: 32px 36px; }
+
+.auth-title {
+    font-size: 22px; font-weight: 700; color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.auth-desc {
+    font-size: 14px; color: #6b7280; margin-bottom: 24px;
+}
+
+/* Input groups with icons */
+.auth-input-group { position: relative; margin-bottom: 16px; }
+
+.auth-input-group .input-icon {
+    position: absolute;
+    left: 14px; top: 50%; transform: translateY(-50%);
+    color: #9ca3af; font-size: 14px;
+    pointer-events: none; z-index: 5;
+}
+
+.auth-input-group .form-control {
+    padding-left: 40px;
+    border-radius: 10px;
+    border: 1.5px solid #e5e7eb;
+    font-size: 14px;
+    min-height: 46px;
+    transition: all 0.3s ease;
+}
+
+.auth-input-group .form-control:focus {
+    border-color: #1a365d;
+    box-shadow: 0 0 0 3px rgba(26,54,93,0.1);
+}
+
+.auth-input-group .toggle-pw {
+    position: absolute;
+    right: 12px; top: 50%; transform: translateY(-50%);
+    background: none; border: none;
+    color: #9ca3af; cursor: pointer; padding: 4px;
+    z-index: 5;
+}
+
+/* Password strength */
+.pw-strength-bar {
+    height: 4px; border-radius: 2px;
+    background: #e5e7eb; margin-top: 6px;
+    overflow: hidden;
+}
+
+.pw-strength-fill {
+    height: 100%; border-radius: 2px;
+    transition: width 0.4s ease, background 0.3s ease;
+    width: 0%;
+}
+
+.pw-strength-fill.weak   { background: #dc2626; width: 25%; }
+.pw-strength-fill.fair   { background: #d97706; width: 50%; }
+.pw-strength-fill.good   { background: #0284c7; width: 75%; }
+.pw-strength-fill.strong { background: #059669; width: 100%; }
+
+.pw-strength-text { font-size: 11px; margin-top: 4px; }
+
+/* Submit button */
+.btn-auth {
+    width: 100%;
+    min-height: 48px;
+    background: linear-gradient(135deg, #1a365d, #2d4a7a);
+    color: white; border: none;
+    border-radius: 10px;
+    font-size: 15px; font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+}
+
+.btn-auth:hover {
+    background: linear-gradient(135deg, #0f2241, #1a365d);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 25px rgba(26,54,93,0.35);
+    color: white;
+}
+
+.btn-auth:active { transform: translateY(0); }
+
+/* Divider */
+.auth-divider {
+    text-align: center; position: relative; margin: 20px 0;
+}
+
+.auth-divider::before {
+    content: ''; position: absolute;
+    top: 50%; left: 0; right: 0; height: 1px;
+    background: #e5e7eb;
+}
+
+.auth-divider span {
+    background: white; padding: 0 12px;
+    position: relative; font-size: 12px; color: #9ca3af;
+}
+
+/* Auth footer links */
+.auth-footer {
+    text-align: center; padding: 20px 36px;
+    border-top: 1px solid #f3f4f6;
+    font-size: 14px; color: #6b7280;
+}
+
+.auth-footer a { color: #1a365d; font-weight: 600; }
+.auth-footer a:hover { color: #d4af37; }
+
+/* Alert styles in auth */
+.auth-alert {
+    border-radius: 10px; border: none; font-size: 13px;
+    padding: 12px 16px; margin-bottom: 16px;
+}
+
+/* Driver Register Multistep */
+.driver-register-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2241 0%, #1a365d 100%);
+    padding: 30px 15px;
+}
+
+.driver-reg-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.35);
+    max-width: 860px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.driver-reg-header {
+    background: linear-gradient(135deg, #0f2241, #1a365d);
+    padding: 28px 36px;
+}
+
+/* Progress steps */
+.reg-progress {
+    display: flex;
+    gap: 0;
+    padding: 20px 36px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e5e7eb;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.reg-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+    min-width: 70px;
+    position: relative;
+}
+
+.reg-step::after {
+    content: '';
+    position: absolute;
+    top: 16px; left: calc(50% + 16px);
+    width: calc(100% - 32px);
+    height: 2px;
+    background: #e5e7eb;
+    z-index: 0;
+}
+
+.reg-step:last-child::after { display: none; }
+
+.reg-step.done::after  { background: #059669; }
+.reg-step.active::after { background: #e5e7eb; }
+
+.step-bubble {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: #e5e7eb;
+    color: #9ca3af;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700;
+    z-index: 1;
+    transition: all 0.3s;
+}
+
+.reg-step.active .step-bubble { background: #1a365d; color: #d4af37; }
+.reg-step.done   .step-bubble { background: #059669; color: white; }
+
+.step-label { font-size: 10px; color: #9ca3af; text-align: center; white-space: nowrap; }
+.reg-step.active .step-label { color: #1a365d; font-weight: 600; }
+.reg-step.done   .step-label { color: #059669; }
+
+/* Form sections */
+.reg-form-section {
+    padding: 32px 36px;
+    display: none;
+}
+
+.reg-form-section.active { display: block; }
+
+.section-header-reg {
+    margin-bottom: 24px; padding-bottom: 16px;
+    border-bottom: 2px solid #f3f4f6;
+}
+
+.section-header-reg h3 {
+    font-size: 18px; font-weight: 700; color: #1a365d; margin: 0 0 4px;
+}
+
+.section-header-reg p { font-size: 13px; color: #6b7280; margin: 0; }
+
+/* File upload preview */
+.file-preview-box {
+    border: 2px dashed #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.file-preview-box:hover, .file-preview-box.has-file {
+    border-color: #1a365d;
+    background: rgba(26,54,93,0.03);
+}
+
+.file-preview-box input { display: none; }
+
+.file-preview-img {
+    max-height: 100px;
+    max-width: 100%;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+/* Nav buttons */
+.reg-nav-buttons {
+    display: flex; gap: 12px; justify-content: space-between;
+    padding: 20px 36px; border-top: 1px solid #e5e7eb;
+    background: #f8f9fa;
+}
+
+/* Checkbox certification */
+.cert-item {
+    border: 1.5px solid #e5e7eb; border-radius: 10px; padding: 16px;
+    margin-bottom: 12px; transition: all 0.3s;
+}
+
+.cert-item.active { border-color: #1a365d; background: rgba(26,54,93,0.03); }
+
+.cert-files { display: none; margin-top: 12px; padding-top: 12px; border-top: 1px solid #e5e7eb; }
+.cert-item.active .cert-files { display: block; }
+
+@media (max-width: 576px) {
+    .auth-body, .auth-footer { padding-left: 24px; padding-right: 24px; }
+    .auth-header { padding: 24px; }
+    .reg-form-section { padding: 20px; }
+    .reg-nav-buttons { padding: 16px 20px; }
+    .driver-reg-header { padding: 20px; }
+}

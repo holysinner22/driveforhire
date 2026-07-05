@@ -1,0 +1,153 @@
+[12-Jun-2026 15:17:36 Africa/Dar_es_Salaam] PHP Fatal error:  Cannot redeclare e() (previously declared in C:\xampp\htdocs\driveforhire\helpers\functions.php:228) in C:\xampp\htdocs\driveforhire\core\Security.php on line 130
+[12-Jun-2026 15:29:51 Africa/Dar_es_Salaam] PHP Fatal error:  Cannot redeclare e() (previously declared in C:\xampp\htdocs\driveforhire\helpers\functions.php:228) in C:\xampp\htdocs\driveforhire\core\Security.php on line 130
+[12-Jun-2026 15:29:52 Africa/Dar_es_Salaam] PHP Fatal error:  Cannot redeclare e() (previously declared in C:\xampp\htdocs\driveforhire\helpers\functions.php:228) in C:\xampp\htdocs\driveforhire\core\Security.php on line 130
+[12-Jun-2026 15:29:56 Africa/Dar_es_Salaam] PHP Fatal error:  Cannot redeclare e() (previously declared in C:\xampp\htdocs\driveforhire\helpers\functions.php:228) in C:\xampp\htdocs\driveforhire\core\Security.php on line 130
+[12-Jun-2026 15:30:38 Africa/Dar_es_Salaam] PHP Fatal error:  Cannot redeclare e() (previously declared in C:\xampp\htdocs\driveforhire\helpers\functions.php:228) in C:\xampp\htdocs\driveforhire\core\Security.php on line 130
+[12-Jun-2026 16:13:18 Africa/Dar_es_Salaam] Payment submit error: SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1
+[12-Jun-2026 16:15:04 Africa/Dar_es_Salaam] Payment submit error: SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1
+[12-Jun-2026 16:17:03 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function setFlash() in C:\xampp\htdocs\driveforhire\customer\ratings.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\customer\ratings.php on line 14
+[12-Jun-2026 16:17:26 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function setFlash() in C:\xampp\htdocs\driveforhire\customer\ratings.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\customer\ratings.php on line 14
+[12-Jun-2026 16:17:50 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function db() in C:\xampp\htdocs\driveforhire\core\Auth.php:72
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\auth\logout.php(3): Auth::logout()
+#1 {main}
+  thrown in C:\xampp\htdocs\driveforhire\core\Auth.php on line 72
+[12-Jun-2026 16:19:20 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function db() in C:\xampp\htdocs\driveforhire\core\Auth.php:72
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\auth\logout.php(3): Auth::logout()
+#1 {main}
+  thrown in C:\xampp\htdocs\driveforhire\core\Auth.php on line 72
+[12-Jun-2026 16:19:21 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function db() in C:\xampp\htdocs\driveforhire\core\Auth.php:72
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\auth\logout.php(3): Auth::logout()
+#1 {main}
+  thrown in C:\xampp\htdocs\driveforhire\core\Auth.php on line 72
+[12-Jun-2026 16:19:24 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function db() in C:\xampp\htdocs\driveforhire\core\Auth.php:72
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\auth\logout.php(3): Auth::logout()
+#1 {main}
+  thrown in C:\xampp\htdocs\driveforhire\core\Auth.php on line 72
+[12-Jun-2026 16:24:10 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.id' in 'field list' in C:\xampp\htdocs\driveforhire\config\database.php:43
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\config\database.php(43): PDO->prepare('SELECT d.id, d....')
+#1 C:\xampp\htdocs\driveforhire\config\database.php(60): Database->query('SELECT d.id, d....', Array)
+#2 C:\xampp\htdocs\driveforhire\admin\dashboard.php(29): Database->fetchAll('SELECT d.id, d....')
+#3 {main}
+  thrown in C:\xampp\htdocs\driveforhire\config\database.php on line 43
+[12-Jun-2026 16:32:27 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 16:32:27 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 16:49:08 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 16:49:08 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 17:06:30 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 17:06:30 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 17:07:17 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 17:07:17 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 17:14:01 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 17:14:01 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 17:27:03 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 17:27:03 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 17:33:56 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 17:33:56 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[12-Jun-2026 22:29:42 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[12-Jun-2026 22:29:42 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[14-Jun-2026 18:18:01 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[14-Jun-2026 18:18:01 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[14-Jun-2026 18:27:10 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[14-Jun-2026 18:27:10 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[14-Jun-2026 18:27:13 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[14-Jun-2026 18:27:13 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[14-Jun-2026 18:33:18 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[14-Jun-2026 18:33:18 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[15-Jun-2026 21:25:40 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[15-Jun-2026 21:25:40 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[16-Jun-2026 07:49:08 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[16-Jun-2026 07:49:08 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[16-Jun-2026 07:55:32 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[16-Jun-2026 07:55:32 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[16-Jun-2026 08:20:28 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[16-Jun-2026 08:20:28 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[16-Jun-2026 08:22:37 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function docStatusBadge() in C:\xampp\htdocs\driveforhire\driver\profile.php:222
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\driver\profile.php on line 222
+[16-Jun-2026 08:23:24 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function docStatusBadge() in C:\xampp\htdocs\driveforhire\driver\profile.php:222
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\driver\profile.php on line 222
+[16-Jun-2026 08:34:12 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 189
+[16-Jun-2026 08:34:12 Africa/Dar_es_Salaam] PHP Warning:  foreach() argument must be of type array|object, int given in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 223
+[20-Jun-2026 11:55:33 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 11:55:43 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 11:55:59 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 11:56:03 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 11:59:55 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 12:02:49 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\driveforhire\config\database.php:44
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\config\database.php(44): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\driveforhire\config\database.php(82): Database->query('INSERT INTO act...', Array)
+#2 C:\xampp\htdocs\driveforhire\core\Auth.php(60): Database->execute('INSERT INTO act...', Array)
+#3 C:\xampp\htdocs\driveforhire\auth\login.php(19): Auth::login('admin@driveforh...', 'Admin@123', '::1')
+#4 {main}
+  thrown in C:\xampp\htdocs\driveforhire\config\database.php on line 44
+[20-Jun-2026 12:04:31 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 12:09:44 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[20-Jun-2026 12:09:48 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[22-Jun-2026 13:59:59 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught TypeError: truncate(): Argument #1 ($str) must be of type string, null given, called in C:\xampp\htdocs\driveforhire\admin\dashboard.php on line 159 and defined in C:\xampp\htdocs\driveforhire\helpers\functions.php:202
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\admin\dashboard.php(159): truncate(NULL, 20)
+#1 {main}
+  thrown in C:\xampp\htdocs\driveforhire\helpers\functions.php on line 202
+[22-Jun-2026 23:20:50 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'password' in 'field list' in C:\xampp\htdocs\driveforhire\config\database.php:43
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\config\database.php(43): PDO->prepare('SELECT id, emai...')
+#1 C:\xampp\htdocs\driveforhire\config\database.php(60): Database->query('SELECT id, emai...', Array)
+#2 C:\xampp\htdocs\driveforhire\test_users.php(7): Database->fetchAll('SELECT id, emai...')
+#3 {main}
+  thrown in C:\xampp\htdocs\driveforhire\config\database.php on line 43
+[22-Jun-2026 23:20:50 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'password' in 'field list' in C:\xampp\htdocs\driveforhire\config\database.php:43
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\config\database.php(43): PDO->prepare('SELECT id, emai...')
+#1 C:\xampp\htdocs\driveforhire\config\database.php(60): Database->query('SELECT id, emai...', Array)
+#2 C:\xampp\htdocs\driveforhire\test_users.php(7): Database->fetchAll('SELECT id, emai...')
+#3 {main}
+  thrown in C:\xampp\htdocs\driveforhire\config\database.php on line 43
+[23-Jun-2026 00:36:00 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Jun-2026 00:36:13 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Jun-2026 00:36:24 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Jun-2026 00:36:45 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Jun-2026 00:36:54 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Jun-2026 13:17:31 Africa/Dar_es_Salaam] Booking create error: SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1
+[23-Jun-2026 13:17:31 Africa/Dar_es_Salaam] Booking create error: SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1
+[23-Jun-2026 13:35:38 Africa/Dar_es_Salaam] PHP Warning:  finfo::file(C:\xampp\htdocs\driveforhire/assets/img/logo.png): Failed to open stream: No such file or directory in C:\xampp\htdocs\driveforhire\core\Security.php on line 76
+[23-Jun-2026 13:35:38 Africa/Dar_es_Salaam] PHP Warning:  finfo::file(C:\xampp\htdocs\driveforhire/assets/img/logo.png): Failed to open stream: No such file or directory in C:\xampp\htdocs\driveforhire\core\Security.php on line 76
+[23-Jun-2026 19:15:46 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function flashMessage() in C:\xampp\htdocs\driveforhire\admin\escrow.php:63
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\admin\escrow.php on line 63
+[23-Jun-2026 19:16:05 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function flashMessage() in C:\xampp\htdocs\driveforhire\admin\disputes.php:44
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\admin\disputes.php on line 44
+[23-Jun-2026 19:20:30 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function flashMessage() in C:\xampp\htdocs\driveforhire\owner\disputes.php:47
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\owner\disputes.php on line 47
+[23-Jun-2026 19:21:06 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Call to undefined function flashMessage() in C:\xampp\htdocs\driveforhire\customer\disputes.php:93
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\driveforhire\customer\disputes.php on line 93
+[26-Jun-2026 13:27:22 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\driveforhire\config\database.php:44
+Stack trace:
+#0 C:\xampp\htdocs\driveforhire\config\database.php(44): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\driveforhire\config\database.php(82): Database->query('INSERT INTO act...', Array)
+#2 C:\xampp\htdocs\driveforhire\core\Auth.php(60): Database->execute('INSERT INTO act...', Array)
+#3 C:\xampp\htdocs\driveforhire\auth\login.php(19): Auth::login('driver_mwamba', 'Driver@123', '::1')
+#4 {main}
+  thrown in C:\xampp\htdocs\driveforhire\config\database.php on line 44
+[26-Jun-2026 13:27:29 Africa/Dar_es_Salaam] DB Connection Failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
